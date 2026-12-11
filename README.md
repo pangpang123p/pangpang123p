@@ -131,17 +131,17 @@ SQLite · NPOI · openpyxl · pytest · Git · CMake · PyInstaller
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/pangpang123p/pangpang123p/profile-summary/profile-details.svg" height="165" alt="profile details" />
-<img src="https://raw.githubusercontent.com/pangpang123p/pangpang123p/profile-summary/stats.svg" height="165" alt="stats" />
+<img src="https://raw.githubusercontent.com/pangpang123p/pangpang123p/profile-summary/profile-summary-card-output/github/0-profile-details.svg" height="165" alt="profile details" />
+<img src="https://raw.githubusercontent.com/pangpang123p/pangpang123p/profile-summary/profile-summary-card-output/github/3-stats.svg" height="165" alt="stats" />
 
 <br />
 
-<img src="https://raw.githubusercontent.com/pangpang123p/pangpang123p/profile-summary/repos-per-language.svg" height="165" alt="repos per language" />
-<img src="https://raw.githubusercontent.com/pangpang123p/pangpang123p/profile-summary/most-commit-language.svg" height="165" alt="most commit language" />
+<img src="https://raw.githubusercontent.com/pangpang123p/pangpang123p/profile-summary/profile-summary-card-output/github/1-repos-per-language.svg" height="165" alt="repos per language" />
+<img src="https://raw.githubusercontent.com/pangpang123p/pangpang123p/profile-summary/profile-summary-card-output/github/2-most-commit-language.svg" height="165" alt="most commit language" />
 
 <br />
 
-<img src="https://raw.githubusercontent.com/pangpang123p/pangpang123p/profile-summary/productive-time.svg" height="165" alt="productive time" />
+<img src="https://raw.githubusercontent.com/pangpang123p/pangpang123p/profile-summary/profile-summary-card-output/github/4-productive-time.svg" height="165" alt="productive time" />
 
 </div>
 
