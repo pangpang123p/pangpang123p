@@ -1,10 +1,11 @@
-# 👋 Hi, I'm pangpang123p
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=190&color=gradient&customColorList=6,11,20&text=Code%20%26%20Curiosity&desc=%E4%BB%A3%E7%A0%81%E3%80%81%E8%AE%BE%E5%A4%87%E5%92%8C%E4%B8%80%E7%82%B9%E5%A5%BD%E5%A5%87&fontSize=42&fontColor=ffffff&descSize=16" width="100%" />
+<img src="./assets/profile-banner.svg" width="100%" alt="Code and Curiosity - pangpang123p" />
 
-**Software Developer · Industrial Automation · Computer Vision**
+### Software Developer · Industrial Vision · Embedded Systems
+
+**让机器看得清，让软件跑得稳。**
 
 *白天和设备打交道，晚上和 Bug 讲道理。*
 
@@ -12,118 +13,204 @@
 
 ---
 
-## 🧑‍💻 About Me
+## 👋 About Me
 
 一个喜欢折腾技术，也喜欢把问题搞明白的软件开发工程师。
 
-目前主要在工业检测、机器视觉、嵌入式和桌面软件之间来回切换。
+主要在 **工业检测、机器视觉、嵌入式和桌面软件** 之间来回切换。
 
-- 🔭 主要折腾：工业视觉检测、自动化设备软件
-- 💻 常用语言：C#、Python、C、C++
-- ⚙️ 经常接触：MCU、PLC、串口通信、TCP/UDP、设备 SDK
-- 🧪 喜欢做的事：排查问题、写小工具、优化重复工作
-- ☕ 日常状态：代码可以重构，咖啡不能凉太久
+- 🔭 **Focus:** Industrial Vision & Automation
+- 💻 **Languages:** C# · Python · C · C++
+- ⚙️ **Hardware:** MCU · PLC · Sensors · Industrial Devices
+- 🔌 **Communication:** UART · Modbus · TCP / UDP
+- 🧰 **Tools:** Qt · PyQt · WinForms · SQLite
 
-我的开发理念比较简单：
+我的开发习惯比较简单：
 
-**能复现的问题才好解决，能解释清楚的代码才算写明白。**
+> 先复现问题，再寻找原因；先理解数据，再动手改代码。
 
-## 🛠️ Things I've Built
+相比重复手动操作，更喜欢写个小工具一次解决。
 
-### 🔭 Industrial Vision & Inspection
+---
 
-**工业视觉检测与分拣系统**
+## 🧭 Core Focus
 
-C# / .NET Framework 4.8
+<table>
+<tr>
+<td width="33%" valign="top">
 
-- 成像 SDK、图像处理与检测流程集成
-- PLC 通信与自动分拣控制
-- UDP / Modbus 通信
-- 检测数据与班次统计
+<h3>👁️ Industrial Vision</h3>
 
-### 🧪 Protocol Testing Tools
+工业视觉检测与自动化设备软件。
+
+- 图像采集与处理
+- 检测流程集成
+- PLC 控制与分拣
+- 设备数据管理
+
+**C# · .NET · Vision SDK · Modbus**
+
+</td>
+<td width="33%" valign="top">
+
+<h3>⚙️ Embedded Systems</h3>
+
+从底层控制到设备通信。
+
+- MCU 固件开发
+- 信号采集
+- 串口协议
+- 控制逻辑实现
+
+**C · RISC-V · CH32V · UART**
+
+</td>
+<td width="33%" valign="top">
+
+<h3>🛠️ Developer Tools</h3>
+
+让开发和现场工作更简单。
+
+- 桌面应用
+- 自动化脚本
+- 日志分析
+- 数据处理与校验
+
+**Python · PyQt · Qt · SQLite**
+
+</td>
+</tr>
+</table>
+
+---
+
+## 🧪 Selected Works
+
+一些参与过的工程项目，以及开发过程中积累的工具和实践。
+
+### 01 · 🔭 Industrial Vision Inspection
+
+**工业视觉检测与自动分拣系统**
+
+`C#` `WinForms` `.NET Framework 4.8`
+
+- 成像 SDK 集成与图像处理流程
+- 检测逻辑与 PLC 通信
+- 自动分拣控制与设备状态管理
+- 检测数据及班次统计
+
+*让成像、检测、控制和数据统计形成完整的工作流程。*
+
+### 02 · 🧪 Protocol Test Bench
 
 **串口协议测试台**
 
-Python / PyQt5
+`Python` `PyQt5` `QSerialPort`
 
 - 异步串口通信
 - 自定义二进制协议解析
 - 心跳检测与通信状态管理
 - 自动化测试及日志导出
 
-### 📊 Data & Reporting
+*把复杂的通信过程变得可观察、可测试。*
 
-**日志分析与报表工具**
+### 03 · 📊 Log & Reporting Tools
 
-Python / PyQt6 / openpyxl
+**日志分析与自动报表工具**
 
-- 解析设备运行日志
-- 按白班、夜班口径生成报表
+`Python` `PyQt6` `openpyxl`
+
+- 设备日志解析
+- 白班 / 夜班数据整理
+- Excel 报表自动生成
 - 多线程任务处理
-- Excel 自动化处理
 
-### 🗃 Data Integrity Tools
+*让数据整理少一点重复劳动。*
+
+### 04 · 🗃️ Data Integrity Tools
 
 **光谱数据管理与导出工具**
 
-Python / SQLite / pytest
+`Python` `PyQt5` `SQLite` `pytest`
 
-- 数据匹配与完整性检查
-- SHA-256 文件校验
-- 原子替换，避免不完整文件覆盖
+- 数据库与导出文件匹配检查
+- SHA-256 完整性校验
+- 原子替换与安全导出
+- 数据一致性验证
 
-### ⚙️ Embedded Development
+*数据可以复杂，但导出结果应该可靠。*
+
+### 05 · ⚡ Embedded Control Firmware
 
 **嵌入式控制固件**
 
-C / CH32V007 / RISC-V
+`C` `CH32V007` `RISC-V`
 
 - 信号采集
 - Flash 参数存储
 - 串口 CLI
 - 控制逻辑与通信协议
 
-### 🖥 Desktop Applications
+*从寄存器到实际设备，让每个环节都能跑起来。*
+
+### 06 · 🖥️ Qt Desktop Application
 
 **Qt 桌面应用**
 
-C++ / Qt / CMake
+`C++` `Qt` `CMake`
 
 - 无边框自绘界面
 - 流程动画
 - 登录与权限管理
 
+*除了功能，也希望软件有一点设计感。*
+
+<sub>部分项目经历来自实际工程工作，公开描述已作概括，不包含公司内部代码及客户资料。</sub>
+
 ---
 
-## 🔧 Tech Stack
+## 🧰 Technology Stack
 
 **Languages**
 
-C · C++ · C# · Python
+`C` `C++` `C#` `Python`
 
 **Desktop Development**
 
-.NET WinForms · PyQt5 · PyQt6 · Qt
+`.NET WinForms` `PyQt5` `PyQt6` `Qt` `CMake`
 
-**Embedded & Communication**
+**Embedded & Industrial Communication**
 
-RISC-V · CH32V · UART · Modbus RTU · TCP · UDP · PLC
+`RISC-V` `CH32V007` `UART` `Modbus RTU` `TCP` `UDP` `PLC`
 
 **Data & Engineering**
 
-SQLite · NPOI · openpyxl · pytest · Git · CMake · PyInstaller
+`SQLite` `NPOI` `openpyxl` `pytest` `PyInstaller` `Git`
 
 ---
 
-## 🌱 A Few Things About Me
+## 🧠 Engineering Notes
 
-- 喜欢研究一个问题到底发生在哪个环节。
-- 相比重复手动操作，更喜欢写个脚本一次解决。
-- 相信日志是程序员最诚实的朋友。
-- 偶尔折腾新技术，偶尔也会被一个低级 Bug 折腾半天。
+一些一直比较认同的开发习惯：
 
-**可乐不加冰，代码尽量不留 Bug。**
+- 🔍 Reproduce first, fix later. 先复现，再解决。
+- 📝 Logs are clues, not conclusions. 日志是线索，不是结论。
+- 🧩 Understand the whole flow before changing one part. 先理解完整流程，再修改局部。
+- 🔒 Data integrity matters. 数据正确性比看起来运行成功更重要。
+- 🛠️ Automate the boring stuff. 重复的事情交给工具。
+
+---
+
+## 🌱 Beyond Code
+
+技术之外，也有一些简单的小偏好：
+
+- 🥤 可乐不加冰。
+- 🔧 喜欢研究新工具，偶尔折腾一些有意思的小项目。
+- 🎮 偶尔玩游戏，给大脑换个频道。
+- 🌤️ 相比一直待在电脑前，也喜欢出去走走。
+
+**Stay curious. Keep building.**
 
 ---
 
@@ -131,41 +218,18 @@ SQLite · NPOI · openpyxl · pytest · Git · CMake · PyInstaller
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/pangpang123p/pangpang123p/profile-summary/profile-summary-card-output/github/0-profile-details.svg" height="165" alt="profile details" />
-<img src="https://raw.githubusercontent.com/pangpang123p/pangpang123p/profile-summary/profile-summary-card-output/github/3-stats.svg" height="165" alt="stats" />
+<a href="https://github.com/pangpang123p?tab=repositories">
+  <img src="https://img.shields.io/badge/Explore-My%20Repositories-1F6FEB?style=for-the-badge&logo=github&logoColor=white" alt="Repositories" />
+</a>
+
+<a href="https://github.com/pangpang123p">
+  <img src="https://img.shields.io/badge/GitHub-pangpang123p-24292F?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Profile" />
+</a>
 
 <br />
-
-<img src="https://raw.githubusercontent.com/pangpang123p/pangpang123p/profile-summary/profile-summary-card-output/github/1-repos-per-language.svg" height="165" alt="repos per language" />
-<img src="https://raw.githubusercontent.com/pangpang123p/pangpang123p/profile-summary/profile-summary-card-output/github/2-most-commit-language.svg" height="165" alt="most commit language" />
-
-<br />
-
-<img src="https://raw.githubusercontent.com/pangpang123p/pangpang123p/profile-summary/profile-summary-card-output/github/4-productive-time.svg" height="165" alt="productive time" />
-
-</div>
-
-> 卡片由 GitHub Actions 每天自动生成，基于公开贡献数据（含私有仓库贡献需在 GitHub 设置中开启 Include private contributions）。
-
-### 🐍 贡献轨迹
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/pangpang123p/pangpang123p/output/github-contribution-grid-snake-dark.svg" />
-  <img src="https://raw.githubusercontent.com/pangpang123p/pangpang123p/output/github-contribution-grid-snake.svg" alt="snake animation" width="100%" />
-</picture>
-
-</div>
-
----
-
-<div align="center">
 
 *Thanks for stopping by.*
 
-如果你也喜欢工业软件、嵌入式、机器视觉，或者只是想聊聊技术，欢迎交流。
-
-**Stay curious. Keep building. ☕**
+**代码可以慢慢写，好奇心不要停。 ☕**
 
 </div>
