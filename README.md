@@ -5,9 +5,8 @@
 
 ### Software Developer · Industrial Vision · Embedded Systems
 
-**让机器看得清，让软件跑得稳。**
 
-*白天和设备打交道，晚上和 Bug 讲道理。*
+*白天和设备打交道，晚上和 Bug 有游戏讲道理。*
 
 </div>
 
@@ -15,9 +14,9 @@
 
 ## 👋 About Me
 
-一个喜欢折腾技术，也喜欢把问题搞明白的软件开发工程师。
+一个喜欢折腾技术，喜欢把问题搞明白。
 
-主要在 **工业检测、机器视觉、嵌入式和桌面软件** 之间来回切换。
+在 **工业检测、机器视觉、嵌入式和桌面软件** 之间来回切换。
 
 - 🔭 **Focus:** Industrial Vision & Automation
 - 💻 **Languages:** C# · Python · C · C++
@@ -25,9 +24,6 @@
 - 🔌 **Communication:** UART · Modbus · TCP / UDP
 - 🧰 **Tools:** Qt · PyQt · WinForms · SQLite
 
-我的开发习惯比较简单：
-
-> 先复现问题，再寻找原因；先理解数据，再动手改代码。
 
 相比重复手动操作，更喜欢写个小工具一次解决。
 
@@ -86,7 +82,7 @@
 
 ## 🧪 Selected Works
 
-一些参与过的工程项目，以及开发过程中积累的工具和实践。
+开发过程中积累的工具和实践。
 
 ### 01 · 🔭 Industrial Vision Inspection
 
@@ -203,11 +199,10 @@
 
 ## 🌱 Beyond Code
 
-技术之外，也有一些简单的小偏好：
 
 - 🥤 可乐不加冰。
 - 🔧 喜欢研究新工具，偶尔折腾一些有意思的小项目。
-- 🎮 偶尔玩游戏，给大脑换个频道。
+- 🎮 玩游戏，给大脑换个频道。
 - 🌤️ 相比一直待在电脑前，也喜欢出去走走。
 
 **Stay curious. Keep building.**
