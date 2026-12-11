@@ -3,110 +3,127 @@
 
 <img src="./assets/profile-banner.svg" width="100%" alt="Code & Curiosity" />
 
-### Software Developer · Industrial Vision · Embedded Systems
+<br/>
 
-*白天和设备打交道，晚上和 Bug 讲道理；有空打打游戏。*
+**SOFTWARE ENGINEER · INDUSTRIAL VISION · EMBEDDED SYSTEMS**
+
+*让代码连接设备，让技术解决实际问题。*
 
 </div>
 
 ---
 
-## 👋 About Me
+## Profile
 
-喜欢折腾技术，也喜欢把问题搞明白。
+I'm a software developer interested in how software interacts with the physical world.
 
-主要做工业视觉、嵌入式控制和桌面软件。  
-常用 C#、Python、C/C++。
+目前主要从事工业检测设备软件开发，工作涉及机器视觉、嵌入式控制、设备通信及桌面应用。
 
-## 🧭 What I Do
-
-| 👁️ Industrial Vision | ⚙️ Embedded Systems | 🛠️ Developer Tools |
-|:---:|:---:|:---:|
-| 图像采集与处理 | MCU 固件开发 | 桌面应用 |
-| 检测与自动分拣 | 设备通信与控制 | 自动化脚本 |
-| C# · .NET · PLC | C · RISC-V · UART | Python · Qt |
+喜欢研究问题背后的原理，也喜欢把复杂的事情做得简单可靠。
 
 ---
 
-## 🧪 Things I've Built
+## Expertise
 
-**🔭 Industrial Vision Inspection**
+<table>
+<tr>
+<td width="33%" valign="top">
+
+**01 / Industrial Vision**
+
+工业视觉与自动化
+
+图像采集、检测流程、PLC 集成与自动分拣。
+
+`C#` ` .NET` `Vision SDK`
+
+</td>
+<td width="33%" valign="top">
+
+**02 / Embedded Systems**
+
+嵌入式与设备通信
+
+MCU 固件、信号采集、串口协议与设备控制。
+
+`C` `RISC-V` `UART`
+
+</td>
+<td width="33%" valign="top">
+
+**03 / Software Tools**
+
+桌面应用与工程工具
+
+数据处理、日志分析、自动化及桌面软件。
+
+`Python` `Qt` `SQLite`
+
+</td>
+</tr>
+</table>
+
+---
+
+## Selected Work
+
+**Industrial Vision Inspection**
 
 工业视觉检测与自动分拣系统
 
-`C#` `WinForms` `.NET 4.8` `Modbus`
+`C#` `WinForms` `.NET Framework 4.8`
 
-成像 SDK 集成、图像处理、检测流程、PLC 控制与分拣。
+成像 SDK 集成、图像处理、检测逻辑、PLC 通信与自动分拣控制。
 
-**🧪 Protocol Test Bench**
+**Protocol Test Bench**
 
 串口协议测试台
 
 `Python` `PyQt5` `QSerialPort`
 
-异步串口通信、二进制协议解析、心跳检测与自动化测试。
+异步串口通信、自定义二进制协议解析、心跳监控与自动化测试。
 
-**⚡ Embedded Control Firmware**
+**Embedded Control Firmware**
 
 嵌入式控制固件
 
 `C` `CH32V007` `RISC-V`
 
-信号采集、Flash 参数存储、串口 CLI 与控制逻辑。
+信号采集、Flash 参数管理、串口 CLI 与设备控制逻辑。
 
 <details>
-<summary>More Projects & Experiments · 另外一些折腾过的项目</summary>
+<summary>Additional Engineering Work</summary>
 
-**📊 Log & Reporting Tools**
-
-`Python` `PyQt6` `openpyxl`
-
-设备日志解析、班次数据整理与 Excel 自动报表。
-
-**🗃️ Data Integrity Tools**
-
-`Python` `SQLite` `pytest`
-
-数据匹配、SHA-256 校验与安全导出。
-
-**🖥️ Qt Desktop Application**
-
-`C++` `Qt` `CMake`
-
-无边框自绘界面、流程动画与权限管理。
+- **Log & Reporting Tools** — Python / PyQt6 / openpyxl
+- **Data Integrity Tools** — Python / SQLite / SHA-256
+- **Qt Desktop Application** — C++ / Qt / CMake
 
 </details>
 
 ---
 
-## 🧰 Tech Stack
-
-**Languages**
+## Technologies
 
 `C` `C++` `C#` `Python`
 
-**Frameworks**
+`.NET` `WinForms` `PyQt` `Qt`
 
-`.NET` `WinForms` `PyQt5` `PyQt6` `Qt`
+`RISC-V` `CH32V` `UART` `Modbus` `TCP/IP`
 
-**Embedded & Communication**
-
-`RISC-V` `CH32V007` `UART` `Modbus` `TCP` `UDP` `PLC`
-
-**Tools & Data**
-
-`SQLite` `Git` `CMake` `NPOI` `openpyxl` `pytest`
+`SQLite` `Git` `CMake` `pytest`
 
 ---
 
-## ☕ Beyond Code
+## Beyond Code
 
-可乐不加冰。喜欢游戏、研究新工具，也喜欢偶尔离开电脑出去走走。
+可乐不加冰。
+
+喜欢游戏，喜欢探索新工具，也喜欢偶尔出去走走。
 
 <div align="center">
 
-*Thanks for stopping by.*
+<br/>
 
-**Stay curious. Keep building. ☕**
+*Stay curious. Keep building.*
 
 </div>
