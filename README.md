@@ -3,7 +3,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=gradient&customColorList=6,11,20&text=Industrial%20Automation&desc=%E5%B7%A5%E4%B8%9A%E6%A3%80%E6%B5%8B%E8%AE%BE%E5%A4%87%E8%BD%AF%E4%BB%B6%20%C2%B7%20%E5%9B%BA%E4%BB%B6%E2%86%94%E4%B8%8A%E4%BD%8D%E6%9C%BA%E2%86%94%E8%A7%86%E8%A7%89%E5%88%86%E6%8B%A3&descSize=18&animation=fadeIn&fontSize=42&fontColor=ffffff" width="100%" />
 
 ### pangpang123p
-**工业检测全栈开发** — 让每一块板卡、每一台设备都有靠谱的软件
+**工业检测全栈开发** —可乐不加冰
 
 <a href="https://readme-typing-svg.demolab.com">
   <img src="https://readme-typing-svg.demolab.com?font=Noto+Sans+SC&weight=600&size=22&duration=2800&pause=1000&color=58A6FF&center=true&vCenter=true&multiline=false&repeat=true&lines=%E5%B5%8C%E5%85%A5%E5%BC%8F%E5%9B%BA%E4%BB%B6+RISC-V+MCU;%E4%B8%B2%E5%8F%A3%E5%8D%8F%E8%AE%AE%E4%B8%8E%E6%B5%8B%E8%AF%95%E5%8F%B0%E4%B8%8A%E4%BD%8D%E6%9C%BA;%E5%B7%A5%E4%B8%9A%E8%A7%86%E8%A7%89%E6%A3%80%E6%B5%8B%E5%88%86%E6%8B%A3%E7%B3%BB%E7%BB%9F;PyQt+%2F+Qt+%2F+WinForms+%E6%A1%8C%E9%9D%A2%E5%B7%A5%E7%A8%8B" alt="Typing SVG" />
@@ -31,18 +31,18 @@
 
 ---
 
-## 💼 精选工程
+## 💼 工程
 
-> 均为工业现场落地项目，此处仅展示技术方向，不含项目资料。
+> 开发
 
 | 工程 | 类型 | 做了什么 | 技术亮点 |
 |------|------|----------|----------|
-| 🔭 **工业视觉检测分拣系统** | C# 上位机 | 成像 SDK ↔ 判图 ↔ PLC 剔除 ↔ 班次统计的完整产线闭环 | `.NET Framework 4.8` `Modbus` `UDP` `NPOI` `Serilog` |
-| 🧪 **板卡协议测试台** | Python 上位机 | 异步串口驱动、自定义二进制协议解析、心跳守护、自动化用例执行与日志导出 | `PyQt5` `QSerialPort` `PyInstaller` |
-| 📊 **生产报表离线补生成** | Python 桌面工具 | 解析现场日志，按白班/夜班口径离线补齐 Excel 报表 | `PyQt6` `openpyxl` `QThread` |
-| 🗃 **光谱数据导出工具** | Python 桌面工具 | SQLite 与导出脚本全量匹配检查，SHA256 校验 + 原子替换，导出可信可复现 | `PyQt5` `SQLite` `pytest` |
-| ⚙️ **剔除控制板固件** | 嵌入式 RISC-V | 信号采集、Flash 参数存储、串口 CLI、剔除判据实现与协议文档 | `CH32V007` `C` `MounRiver` |
-| 🖥 **检测线 HMI** | C++/Qt | 无边框自绘界面、流程动画、登录权限控制 | `C++` `Qt` `CMake` |
+| 🔭 **工业视觉检测分拣系统软件** | C# 上位机 | 成像 SDK ↔ 判图 ↔ PLC 剔除 ↔ 班次统计的完整产线闭环 | `.NET Framework 4.8` `Modbus` `UDP` `NPOI` `Serilog` |
+| 🧪 **交互协议测试台** | Python 上位机 | 异步串口驱动、自定义二进制协议解析、心跳守护、自动化用例执行与日志导出 | `PyQt5` `QSerialPort` `PyInstaller` |
+| 📊 **生成报表** | Python 桌面工具 | 解析现场日志，按白班/夜班口径离线补齐 Excel 报表 | `PyQt6` `openpyxl` `QThread` |
+| 🗃 **光谱数据软件** | Python 桌面工具 | SQLite 与导出脚本全量匹配检查，SHA256 校验 + 原子替换，导出可信可复现 | `PyQt5` `SQLite` `pytest` |
+| ⚙️ **下位机** | 嵌入式 RISC-V | 信号采集、Flash 参数存储、串口 CLI、剔除判据实现与协议文档 | `CH32V007` `C` `MounRiver` |
+| 🖥 **QT上位机** | C++/Qt | 无边框自绘界面、流程动画、登录权限控制 | `C++` `Qt` `CMake` |
 
 ---
 
@@ -97,7 +97,7 @@
 
 ---
 
-## 📫 联系我
+## 📫 关注留言
 
 <div align="center">
 
