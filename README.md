@@ -7,7 +7,6 @@
 
 **SOFTWARE ENGINEER · INDUSTRIAL VISION · EMBEDDED SYSTEMS**
 
-*让代码连接设备，让技术解决实际问题。*
 
 </div>
 
