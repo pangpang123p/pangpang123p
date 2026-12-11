@@ -6,7 +6,7 @@
 ### Software Developer · Industrial Vision · Embedded Systems
 
 
-*白天和设备打交道，晚上和 Bug 有游戏讲道理。*
+*白天和设备打交道，晚上和 Bug 与游戏讲道理。*
 
 </div>
 
