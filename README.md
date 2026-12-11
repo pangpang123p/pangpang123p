@@ -131,9 +131,30 @@ SQLite · NPOI · openpyxl · pytest · Git · CMake · PyInstaller
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=pangpang123p&show_icons=true&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=1F6FEB&text_color=C9D1D9&locale=cn" height="165" />
+<img src="https://raw.githubusercontent.com/pangpang123p/pangpang123p/profile-summary/profile-details.svg" height="165" alt="profile details" />
+<img src="https://raw.githubusercontent.com/pangpang123p/pangpang123p/profile-summary/stats.svg" height="165" alt="stats" />
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=pangpang123p&layout=compact&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&locale=cn&langs_count=6" height="165" />
+<br />
+
+<img src="https://raw.githubusercontent.com/pangpang123p/pangpang123p/profile-summary/repos-per-language.svg" height="165" alt="repos per language" />
+<img src="https://raw.githubusercontent.com/pangpang123p/pangpang123p/profile-summary/most-commit-language.svg" height="165" alt="most commit language" />
+
+<br />
+
+<img src="https://raw.githubusercontent.com/pangpang123p/pangpang123p/profile-summary/productive-time.svg" height="165" alt="productive time" />
+
+</div>
+
+> 卡片由 GitHub Actions 每天自动生成，基于公开贡献数据（含私有仓库贡献需在 GitHub 设置中开启 Include private contributions）。
+
+### 🐍 贡献轨迹
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/pangpang123p/pangpang123p/output/github-contribution-grid-snake-dark.svg" />
+  <img src="https://raw.githubusercontent.com/pangpang123p/pangpang123p/output/github-contribution-grid-snake.svg" alt="snake animation" width="100%" />
+</picture>
 
 </div>
 
