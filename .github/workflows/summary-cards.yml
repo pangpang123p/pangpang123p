@@ -20,5 +20,5 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         with:
           USERNAME: ${{ github.repository_owner }}
+          BRANCH_NAME: profile-summary   # 卡片输出到独立分支，不污染 main
           THEME: github
-          LOCALE: cn
