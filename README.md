@@ -124,6 +124,19 @@ MCU 固件、信号采集、串口协议与设备控制。
 
 <br/>
 
+
+
+<div align="center">
+
+<img src="./assets/circuit-flow.gif"
+     width="100%"
+     alt="Animated Circuit Flow" />
+
+<sub>A little curiosity, always in motion.</sub>
+
+</div>
+
+
 *Stay curious. Keep building.*
 
 </div>
